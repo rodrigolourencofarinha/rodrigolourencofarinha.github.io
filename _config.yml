@@ -36,6 +36,8 @@ permalink: /:title/
 email: 'rodrigo.farinha@tuta.io' # Add Rodrigo's email if provided
 
 # SEO identity
+webmaster_verifications:
+  bing: "720BA84F5292EEF2FF4779972E3FCD25"
 author:
   name: Rodrigo Farinha
   url: https://rodrigofarinha.com/

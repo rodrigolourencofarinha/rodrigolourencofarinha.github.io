@@ -4,7 +4,7 @@ title: Research
 description: "Research by Rodrigo Farinha on quantitative marketing, product innovation, ESG, marketing strategy, entity matching, applied econometrics, and AI-assisted analysis."
 permalink: /research/
 comments: false
-last_modified_at: 2026-08-02
+last_modified_at: 2026-12-14
 seo:
   type: CollectionPage
 ---
@@ -50,7 +50,7 @@ My research combines applied econometrics with large-scale data construction. I 
     </a>
   </strong><br>
   <em>With Anatoli Colicev and Yakov Bart</em><br>
-  Status: Preparing for submission to <em>Journal of Marketing</em>
+  Status: Revise and resubmit at <em>Journal of the Academy of Marketing Science</em>
   <details>
     <summary><strong>Show Abstract</strong></summary>
     <p class="abstract-text">
@@ -78,7 +78,7 @@ My research combines applied econometrics with large-scale data construction. I 
 <div class="project-entry">
   <strong>Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales</strong><br>
   <em>With Kusum Ailawadi, Leandro Guissoni, Jonny Rodrigues, and Thales Teixeira</em><br>
-  Status: Empirical strategy development; target <em>Journal of the Academy of Marketing Science</em>
+  Status: Empirical strategy development; target <em>Journal of Retailing</em>
   <details>
     <summary><strong>Show Abstract</strong></summary>
     <p class="abstract-text">
@@ -105,7 +105,8 @@ My research combines applied econometrics with large-scale data construction. I 
 
 ## Conference and Invited Presentations
 
-- "Does ESG Performance Hinder Product Innovation" - ISMS Marketing Science Conference, June 2026, Portugal; Marketing Dynamics Conference, May 2026, France.
-- "Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales" - ISMS Marketing Science Conference, June 2026, Portugal.
+- "Does ESG Performance Hinder Product Innovation?" - University of Bristol, October 2026, Bristol, United Kingdom; ISMS Marketing Science Conference, June 2026, Portugal; Marketing Dynamics Conference, May 2026, France.
+- "How to Match Entities in Secondary Datasets in Marketing Strategy: Three Approaches" - University of Bristol, October 2026, Bristol, United Kingdom.
+- "Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales" - Fundação Getulio Vargas, September 2026, São Paulo, Brazil; ISMS Marketing Science Conference, June 2026, Portugal.
 - "Out with the New, In with the Old: The Impact of Reformulating Existing Ingredients on Market Share Gains" - ISMS Marketing Science Conference, June 2025, Washington, DC; San Diego State University, January 2025, San Diego, CA; Theory + Practice in Marketing, May 2024, Austin, TX; Fundação Getulio Vargas, March 2024, São Paulo, Brazil; University of California San Diego, March 2023, San Diego, CA.
 - IFAMA Annual World Conference, 2017, Miami, FL; and 2016, Aarhus, Denmark.

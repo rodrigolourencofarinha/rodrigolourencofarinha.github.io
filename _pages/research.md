@@ -105,8 +105,22 @@ My research combines applied econometrics with large-scale data construction. I 
 
 ## Conference and Invited Presentations
 
-- "Does ESG Performance Hinder Product Innovation?" - University of Groningen, November 2026, Online; University of Bristol, October 2026, Bristol, United Kingdom; ISMS Marketing Science Conference, June 2026, Portugal; Marketing Dynamics Conference, May 2026, France.
-- "How to Match Entities in Secondary Datasets in Marketing Strategy: Three Approaches" - University of Bristol, October 2026, Bristol, United Kingdom.
-- "Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales" - Fundação Getulio Vargas, September 2026, São Paulo, Brazil; ISMS Marketing Science Conference, June 2026, Portugal.
-- "Out with the New, In with the Old: The Impact of Reformulating Existing Ingredients on Market Share Gains" - ISMS Marketing Science Conference, June 2025, Washington, DC; San Diego State University, January 2025, San Diego, CA; Theory + Practice in Marketing, May 2024, Austin, TX; Fundação Getulio Vargas, March 2024, São Paulo, Brazil; University of California San Diego, March 2023, San Diego, CA.
-- IFAMA Annual World Conference, 2017, Miami, FL; and 2016, Aarhus, Denmark.
+- "Does ESG Performance Hinder Product Innovation?"
+  - University of Groningen, November 2026, Online
+  - University of Bristol, October 2026, Bristol, United Kingdom
+  - ISMS Marketing Science Conference, June 2026, Portugal
+  - Marketing Dynamics Conference, May 2026, France
+- "How to Match Entities in Secondary Datasets in Marketing Strategy: Three Approaches"
+  - University of Bristol, October 2026, Bristol, United Kingdom
+- "Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales"
+  - Fundação Getulio Vargas, September 2026, São Paulo, Brazil
+  - ISMS Marketing Science Conference, June 2026, Portugal
+- "Out with the New, In with the Old: The Impact of Reformulating Existing Ingredients on Market Share Gains"
+  - ISMS Marketing Science Conference, June 2025, Washington, DC
+  - San Diego State University, January 2025, San Diego, CA
+  - Theory + Practice in Marketing, May 2024, Austin, TX
+  - Fundação Getulio Vargas, March 2024, São Paulo, Brazil
+  - University of California San Diego, March 2023, San Diego, CA
+- IFAMA Annual World Conference
+  - 2017, Miami, FL
+  - 2016, Aarhus, Denmark

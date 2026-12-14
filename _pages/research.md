@@ -90,13 +90,13 @@ My research combines applied econometrics with large-scale data construction. I 
 </div>
 
 <div class="project-entry">
-  <strong>When Executives and Customers Disagree: The Consequences of Strategic Misalignment</strong><br>
+  <strong>Customer Orientation and Financial Restatements</strong><br>
   <em>With Rajkumar Venkatesan, Leandro Guissoni, and Jonny Rodrigues</em><br>
   Status: Data collection
   <details>
     <summary><strong>Show Abstract</strong></summary>
     <p class="abstract-text">
-      Firms often make strategic choices based on executive beliefs about customer priorities, market positioning, and the sources of competitive advantage. This project studies what happens when those beliefs diverge from customers' own perceptions. We examine whether executive-customer misalignment affects strategic execution and commercial outcomes, and which types of disagreement appear most consequential for firm performance.
+      This project asks whether firms whose executives use more customer-oriented language in earnings calls are less likely to misstate their financial reports, and which channels explain this relationship, such as pressure to misreport or firm values. We combine published customer-orientation scores with restatement data from Audit Analytics for publicly traded firms.
     </p>
   </details>
 </div>
@@ -105,7 +105,7 @@ My research combines applied econometrics with large-scale data construction. I 
 
 ## Conference and Invited Presentations
 
-- "Does ESG Performance Hinder Product Innovation?" - University of Bristol, October 2026, Bristol, United Kingdom; ISMS Marketing Science Conference, June 2026, Portugal; Marketing Dynamics Conference, May 2026, France.
+- "Does ESG Performance Hinder Product Innovation?" - University of Groningen, November 2026, Online; University of Bristol, October 2026, Bristol, United Kingdom; ISMS Marketing Science Conference, June 2026, Portugal; Marketing Dynamics Conference, May 2026, France.
 - "How to Match Entities in Secondary Datasets in Marketing Strategy: Three Approaches" - University of Bristol, October 2026, Bristol, United Kingdom.
 - "Complement or Compete: The Interplay Between Channel Type and Product Innovation Type in Determining Product Sales" - Fundação Getulio Vargas, September 2026, São Paulo, Brazil; ISMS Marketing Science Conference, June 2026, Portugal.
 - "Out with the New, In with the Old: The Impact of Reformulating Existing Ingredients on Market Share Gains" - ISMS Marketing Science Conference, June 2025, Washington, DC; San Diego State University, January 2025, San Diego, CA; Theory + Practice in Marketing, May 2024, Austin, TX; Fundação Getulio Vargas, March 2024, São Paulo, Brazil; University of California San Diego, March 2023, San Diego, CA.

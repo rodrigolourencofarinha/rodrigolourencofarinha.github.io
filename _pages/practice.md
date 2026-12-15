@@ -62,14 +62,7 @@ I have led strategy projects in agriculture, chemicals, consumer goods, and publ
 **[Decomposer AI](https://www.decomposer.ai/) — Head of R&D**<br>
 *2024–Present*
 
-At Decomposer AI, I lead research and development for an AI-powered customer-intelligence platform. The platform transforms large volumes of customer reviews and survey data into structured measures across the Customer Value Chain, helping companies identify sources of friction, benchmark competitors, and prioritize improvements.
-
-My work includes:
-
-- Leading the development and evaluation of machine-learning and LLM-based pipelines for classifying and analyzing customer feedback.
-- Building transparent and auditable methods that combine statistical modeling and AI to measure customer experience across Customer Value Chain activities.
-- Translating analysis into recurring reports, dashboards, and strategic recommendations for projects in automotive, consumer electronics, retail, and e-commerce.
-- Coordinating the R&D roadmap across model development, product design, and client needs.
+At Decomposer AI, I lead R&D for a platform that uses AI to turn customer reviews and surveys into measures of customer experience. Companies use these measures to find where customers have problems, compare themselves with competitors, and decide what to fix first. I lead the development of the machine-learning and LLM models and the reports for clients in automotive, consumer electronics, retail, and e-commerce.
 
 ---
 
@@ -80,13 +73,6 @@ My work includes:
 **Sharp Selling — Co-Founder**  
 *Jul 2018 – Sep 2020 · São Paulo, Brazil*
 
-Sharp Selling was a sales training initiative that used micro-learning and gamification to build habits and improve performance. Our approach focused on objection handling, persuasive techniques, and behavior change.
-
-During this time, we:
-- Worked with three client companies.
-- Trained over 500 sales representatives.
-- Helped improve conversion metrics through targeted training.
-
-We closed the business in 2020 after facing challenges in scaling. The experience shaped how I think about product–market fit, experimentation, and execution.
+Sharp Selling trained sales teams with micro-learning and gamification. We worked with three companies and trained more than 500 sales representatives. We closed the business in 2020 because we could not scale it. The experience taught me about product-market fit, experimentation, and execution.
 
 ---

@@ -9,9 +9,7 @@ seo:
   type: CollectionPage
 ---
 
-My research centers on how firms innovate under competing strategic pressures, such as sustainability commitments, financial constraints, and channel structure. For example, I study whether firms with stronger ESG performance launch fewer new products, whether sustainability changes the technologies that firms patent, and whether selling directly or through intermediaries changes the sales of new products and product improvements.
-
-I work with large-scale secondary data from commercial data providers, such as product launches, patents, ESG scores, and financial statements. Combining these sources means finding the same firm in datasets that record its name differently. My paper in the *International Journal of Research in Marketing* gives researchers practical guidance for this step, from exact joins to machine-learning and LLM-assisted screening. I also partner with firms to understand the decisions their managers face, and I study these decisions with the firms' own data, such as sales and customer records. I analyze these data with econometrics and machine learning.
+I study empirical problems in marketing strategy using secondary data and industry partnerships. My current work focuses on product innovation, sustainability, and sales channels.
 
 ---
 

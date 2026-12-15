@@ -25,16 +25,17 @@ I study empirical problems in marketing strategy using secondary data and indust
     <em>International Journal of Research in Marketing</em>.
     DOI: <a id="research-entity-matching-doi" class="analytics-research-article" href="https://doi.org/10.1016/j.ijresmar.2026.06.003" target="_blank" rel="noopener">10.1016/j.ijresmar.2026.06.003</a>
   </p>
-  <p>
-    This paper develops a transparent and auditable workflow for matching entities across secondary marketing datasets using deterministic, probabilistic, and machine-learning- and LLM-assisted approaches.
-  </p>
-  <p>
-    <a id="research-entity-matching-published" class="analytics-research-article" href="https://www.sciencedirect.com/science/article/pii/S0167811626000571" target="_blank" rel="noopener">Published article</a>
-    &middot;
-    <a id="research-entity-matching-preprint" class="analytics-research-article" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6654778" target="_blank" rel="noopener">SSRN preprint</a>
-    &middot;
-    <a id="research-entity-matching-code" class="analytics-research-article" href="https://github.com/rodrigolourencofarinha/Entity-Matching-Demo" target="_blank" rel="noopener">Code and examples</a>
-  </p>
+  <details>
+    <summary><strong>Show Abstract</strong></summary>
+    <p class="abstract-text">
+      Marketing strategy research increasingly relies on merged multi-source datasets spanning firms, brands, and products. Yet such entity matching remains a largely undocumented research design choice, despite its potential to alter samples, estimates, and replicability. This research note develops a cascading entity-matching workflow for marketing strategy research. We outline three progressively intensive matching approaches: deterministic joins using shared identifiers and crosswalks, probabilistic name-based matching with transparent similarity rules, and screening assisted by machine learning (ML) or large language models (LLMs). Finally, we translate this workflow into a practical audit framework specifying what researchers should record, report, and archive. The goal is to establish transparent and auditable matching standards that improve precision, replicability, and cumulative knowledge development in merged-dataset research.
+    </p>
+  </details>
+  <ul>
+    <li><a id="research-entity-matching-published" class="analytics-research-article" href="https://www.sciencedirect.com/science/article/pii/S0167811626000571" target="_blank" rel="noopener">Published article</a></li>
+    <li><a id="research-entity-matching-preprint" class="analytics-research-article" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6654778" target="_blank" rel="noopener">SSRN preprint</a></li>
+    <li><a id="research-entity-matching-code" class="analytics-research-article" href="https://github.com/rodrigolourencofarinha/Entity-Matching-Demo" target="_blank" rel="noopener">Code and examples</a></li>
+  </ul>
 </div>
 
 ---

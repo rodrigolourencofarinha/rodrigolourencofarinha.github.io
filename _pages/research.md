@@ -9,9 +9,9 @@ seo:
   type: CollectionPage
 ---
 
-I am a quantitative researcher focused on empirical problems in marketing strategy. My work studies how firms innovate, compete, and allocate attention and resources in contexts shaped by digitalization, sustainability, regulation, and changing customer behavior.
+My research centers on how firms innovate under competing strategic pressures, such as sustainability commitments, financial constraints, and channel structure. For example, I study whether firms with stronger ESG performance launch fewer new products, whether sustainability changes the technologies that firms patent, and whether selling directly or through intermediaries changes the sales of new products and product improvements.
 
-My research combines applied econometrics with large-scale data construction. I use panel data methods, instrumental variables, time-varying effect models, entity matching, text analysis, and AI-assisted classification to build transparent empirical designs that connect academic theory with real business decisions.
+I work with large-scale secondary data from commercial data providers, such as product launches, patents, ESG scores, and financial statements. Combining these sources means finding the same firm in datasets that record its name differently. My paper in the *International Journal of Research in Marketing* gives researchers practical guidance for this step, from exact joins to machine-learning and LLM-assisted screening. I also partner with firms to understand the decisions their managers face, and I study these decisions with the firms' own data, such as sales and customer records. I analyze these data with econometrics and machine learning.
 
 ---
 

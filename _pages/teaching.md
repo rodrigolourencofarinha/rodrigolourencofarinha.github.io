@@ -6,9 +6,7 @@ permalink: /teaching/
 comments: false
 ---
 
-I teach marketing strategy, innovation, artificial intelligence in business, analytics, and digital transformation. My teaching combines academic research, consulting experience, and practical exercises so participants can connect frameworks to decisions they actually face.
-
-Across MBA, graduate, executive education, and in-company settings, my sessions are designed to be clear, applied, and interactive. Recent instructor ratings range from 4.4 to 4.8 out of 5.0.
+I teach marketing strategy, innovation, analytics, and AI in business in MBA, executive education, and in-company programs. Recent instructor ratings range from 4.4 to 4.8 out of 5.0.
 
 ---
 

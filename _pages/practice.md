@@ -12,7 +12,7 @@ I have more than ten years of experience in [consulting](#consulting) and [start
 
 ## Consulting
 
-I have worked as a strategy consultant and project manager for over ten years, leading projects across sectors such as agriculture, chemicals, consumer goods, and public policy. My work has covered topics like market entry, digital transformation, go-to-market strategy, and innovation design.
+I have led strategy projects in agriculture, chemicals, consumer goods, and public policy, on market entry, go-to-market strategy, digital transformation, and innovation.
 
 ### Selected Clients & Engagements
 

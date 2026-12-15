@@ -6,7 +6,7 @@ permalink: /practice/
 comments: false
 ---
 
-Over the past decade, I have worked with companies of different sizes to support decision-making through strategy, analytics, and innovation. My background includes [consulting](#consulting) and [startups](#startups), focused on supporting strategic choices related to expansion, revenue generation, and market positioning.
+I have more than ten years of experience in [consulting](#consulting) and [startups](#startups), working with companies on strategy, analytics, and innovation.
 
 ---
 
